@@ -24,10 +24,6 @@
     "name": "dept_emp",
     "columns": [
       {
-        "name": "emp_no",
-        "ordinal": 1,
-        "nullable": false,
-        "primaryKeyOrdinal": 1,
         "datatype": {
           "type": "INT4",
           "length": 0,
@@ -35,6 +31,10 @@
           "scale": 0,
           "originalTypeFull": "INTEGER"
         },
+        "name": "emp_no",
+        "ordinal": 1,
+        "nullable": false,
+        "primaryKeyOrdinal": 1,
         "id": "emp_no",
         "flags": "NONE",
         "properties": {
@@ -42,10 +42,6 @@
         }
       },
       {
-        "name": "dept_no",
-        "ordinal": 2,
-        "nullable": false,
-        "primaryKeyOrdinal": 2,
         "datatype": {
           "type": "WSTRING",
           "length": 4,
@@ -53,6 +49,10 @@
           "scale": 0,
           "originalTypeFull": "NVARCHAR(4)"
         },
+        "name": "dept_no",
+        "ordinal": 2,
+        "nullable": false,
+        "primaryKeyOrdinal": 2,
         "id": "dept_no",
         "flags": "NONE",
         "properties": {
@@ -60,10 +60,6 @@
         }
       },
       {
-        "name": "from_date",
-        "ordinal": 3,
-        "nullable": false,
-        "primaryKeyOrdinal": 0,
         "datatype": {
           "type": "DATE",
           "length": 0,
@@ -71,6 +67,10 @@
           "scale": 0,
           "originalTypeFull": "DATE"
         },
+        "name": "from_date",
+        "ordinal": 3,
+        "nullable": false,
+        "primaryKeyOrdinal": 0,
         "id": "from_date",
         "flags": "NONE",
         "properties": {
@@ -78,10 +78,6 @@
         }
       },
       {
-        "name": "to_date",
-        "ordinal": 4,
-        "nullable": false,
-        "primaryKeyOrdinal": 0,
         "datatype": {
           "type": "DATE",
           "length": 0,
@@ -89,6 +85,10 @@
           "scale": 0,
           "originalTypeFull": "DATE"
         },
+        "name": "to_date",
+        "ordinal": 4,
+        "nullable": false,
+        "primaryKeyOrdinal": 0,
         "id": "to_date",
         "flags": "NONE",
         "properties": {
