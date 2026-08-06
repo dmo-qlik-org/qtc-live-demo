@@ -24,10 +24,6 @@
     "name": "customer",
     "columns": [
       {
-        "name": "customer_id",
-        "ordinal": 1,
-        "nullable": false,
-        "primaryKeyOrdinal": 1,
         "datatype": {
           "type": "UINT2",
           "length": 0,
@@ -35,6 +31,10 @@
           "scale": 0,
           "originalTypeFull": "INTEGER"
         },
+        "name": "customer_id",
+        "ordinal": 1,
+        "nullable": false,
+        "primaryKeyOrdinal": 1,
         "id": "customer_id",
         "flags": "NONE",
         "properties": {
@@ -42,10 +42,6 @@
         }
       },
       {
-        "name": "store_id",
-        "ordinal": 2,
-        "nullable": false,
-        "primaryKeyOrdinal": 0,
         "datatype": {
           "type": "UINT1",
           "length": 0,
@@ -53,6 +49,10 @@
           "scale": 0,
           "originalTypeFull": "BYTEINT"
         },
+        "name": "store_id",
+        "ordinal": 2,
+        "nullable": false,
+        "primaryKeyOrdinal": 0,
         "id": "store_id",
         "flags": "NONE",
         "properties": {
@@ -60,10 +60,6 @@
         }
       },
       {
-        "name": "first_name",
-        "ordinal": 3,
-        "nullable": false,
-        "primaryKeyOrdinal": 0,
         "datatype": {
           "type": "WSTRING",
           "length": 45,
@@ -71,6 +67,10 @@
           "scale": 0,
           "originalTypeFull": "NVARCHAR(45)"
         },
+        "name": "first_name",
+        "ordinal": 3,
+        "nullable": false,
+        "primaryKeyOrdinal": 0,
         "id": "first_name",
         "flags": "NONE",
         "properties": {
@@ -78,10 +78,6 @@
         }
       },
       {
-        "name": "last_name",
-        "ordinal": 4,
-        "nullable": false,
-        "primaryKeyOrdinal": 0,
         "datatype": {
           "type": "WSTRING",
           "length": 45,
@@ -89,6 +85,10 @@
           "scale": 0,
           "originalTypeFull": "NVARCHAR(45)"
         },
+        "name": "last_name",
+        "ordinal": 4,
+        "nullable": false,
+        "primaryKeyOrdinal": 0,
         "id": "last_name",
         "flags": "NONE",
         "properties": {
@@ -96,10 +96,6 @@
         }
       },
       {
-        "name": "email",
-        "ordinal": 5,
-        "nullable": true,
-        "primaryKeyOrdinal": 0,
         "datatype": {
           "type": "WSTRING",
           "length": 50,
@@ -107,6 +103,10 @@
           "scale": 0,
           "originalTypeFull": "NVARCHAR(50)"
         },
+        "name": "email",
+        "ordinal": 5,
+        "nullable": true,
+        "primaryKeyOrdinal": 0,
         "id": "email",
         "flags": "NONE",
         "properties": {
@@ -114,10 +114,6 @@
         }
       },
       {
-        "name": "address_id",
-        "ordinal": 6,
-        "nullable": false,
-        "primaryKeyOrdinal": 0,
         "datatype": {
           "type": "UINT2",
           "length": 0,
@@ -125,6 +121,10 @@
           "scale": 0,
           "originalTypeFull": "INTEGER"
         },
+        "name": "address_id",
+        "ordinal": 6,
+        "nullable": false,
+        "primaryKeyOrdinal": 0,
         "id": "address_id",
         "flags": "NONE",
         "properties": {
@@ -132,10 +132,6 @@
         }
       },
       {
-        "name": "active",
-        "ordinal": 7,
-        "nullable": false,
-        "primaryKeyOrdinal": 0,
         "datatype": {
           "type": "INT1",
           "length": 0,
@@ -143,6 +139,10 @@
           "scale": 0,
           "originalTypeFull": "BYTEINT"
         },
+        "name": "active",
+        "ordinal": 7,
+        "nullable": false,
+        "primaryKeyOrdinal": 0,
         "id": "active",
         "flags": "NONE",
         "properties": {
@@ -150,10 +150,6 @@
         }
       },
       {
-        "name": "create_date",
-        "ordinal": 8,
-        "nullable": false,
-        "primaryKeyOrdinal": 0,
         "datatype": {
           "type": "DATETIME",
           "length": 0,
@@ -161,6 +157,10 @@
           "scale": 0,
           "originalTypeFull": "TIMESTAMP_NTZ(0)"
         },
+        "name": "create_date",
+        "ordinal": 8,
+        "nullable": false,
+        "primaryKeyOrdinal": 0,
         "id": "create_date",
         "flags": "NONE",
         "properties": {
@@ -168,10 +168,6 @@
         }
       },
       {
-        "name": "last_update",
-        "ordinal": 9,
-        "nullable": true,
-        "primaryKeyOrdinal": 0,
         "datatype": {
           "type": "DATETIME",
           "length": 0,
@@ -179,6 +175,10 @@
           "scale": 0,
           "originalTypeFull": "TIMESTAMP_NTZ(0)"
         },
+        "name": "last_update",
+        "ordinal": 9,
+        "nullable": true,
+        "primaryKeyOrdinal": 0,
         "id": "last_update",
         "flags": "NONE",
         "properties": {
@@ -186,10 +186,6 @@
         }
       },
       {
-        "name": "new_column_ddl1",
-        "ordinal": 10,
-        "nullable": true,
-        "primaryKeyOrdinal": 0,
         "datatype": {
           "type": "WSTRING",
           "length": 100,
@@ -197,6 +193,10 @@
           "scale": 0,
           "originalTypeFull": "NVARCHAR(100)"
         },
+        "name": "new_column_ddl1",
+        "ordinal": 10,
+        "nullable": true,
+        "primaryKeyOrdinal": 0,
         "id": "new_column_ddl1-312c",
         "flags": "NONE",
         "properties": {
@@ -204,10 +204,6 @@
         }
       },
       {
-        "name": "new_column_ddl2",
-        "ordinal": 11,
-        "nullable": true,
-        "primaryKeyOrdinal": 0,
         "datatype": {
           "type": "WSTRING",
           "length": 100,
@@ -215,6 +211,10 @@
           "scale": 0,
           "originalTypeFull": "NVARCHAR(100)"
         },
+        "name": "new_column_ddl2",
+        "ordinal": 11,
+        "nullable": true,
+        "primaryKeyOrdinal": 0,
         "id": "new_column_ddl2-1643",
         "flags": "NONE",
         "properties": {
@@ -222,10 +222,6 @@
         }
       },
       {
-        "name": "test_column1",
-        "ordinal": 12,
-        "nullable": true,
-        "primaryKeyOrdinal": 0,
         "datatype": {
           "type": "BOOLEAN",
           "length": 0,
@@ -233,6 +229,10 @@
           "scale": 0,
           "originalTypeFull": "BOOLEAN"
         },
+        "name": "test_column1",
+        "ordinal": 12,
+        "nullable": true,
+        "primaryKeyOrdinal": 0,
         "id": "9cc0635b-24b0-4127-a1eb-d753ce5a731e",
         "flags": "NONE",
         "properties": {
@@ -240,10 +240,6 @@
         }
       },
       {
-        "name": "test_column2",
-        "ordinal": 13,
-        "nullable": true,
-        "primaryKeyOrdinal": 0,
         "datatype": {
           "type": "BOOLEAN",
           "length": 0,
@@ -251,6 +247,10 @@
           "scale": 0,
           "originalTypeFull": "BOOLEAN"
         },
+        "name": "test_column2",
+        "ordinal": 13,
+        "nullable": true,
+        "primaryKeyOrdinal": 0,
         "id": "adc3450e-548f-4384-8ce3-e51396bffc52",
         "flags": "NONE",
         "properties": {
@@ -258,10 +258,6 @@
         }
       },
       {
-        "name": "test_column3",
-        "ordinal": 14,
-        "nullable": true,
-        "primaryKeyOrdinal": 0,
         "datatype": {
           "type": "BOOLEAN",
           "length": 0,
@@ -269,6 +265,10 @@
           "scale": 0,
           "originalTypeFull": "BOOLEAN"
         },
+        "name": "test_column3",
+        "ordinal": 14,
+        "nullable": true,
+        "primaryKeyOrdinal": 0,
         "id": "48b421e4-0931-4eef-a3f3-e8fc4cf98e42",
         "flags": "NONE",
         "properties": {
@@ -276,10 +276,6 @@
         }
       },
       {
-        "name": "test_column4",
-        "ordinal": 15,
-        "nullable": true,
-        "primaryKeyOrdinal": 0,
         "datatype": {
           "type": "BOOLEAN",
           "length": 0,
@@ -287,6 +283,10 @@
           "scale": 0,
           "originalTypeFull": "BOOLEAN"
         },
+        "name": "test_column4",
+        "ordinal": 15,
+        "nullable": true,
+        "primaryKeyOrdinal": 0,
         "id": "0a52f9d2-1ab8-4012-83b5-1b1b910b8c10",
         "flags": "NONE",
         "properties": {
