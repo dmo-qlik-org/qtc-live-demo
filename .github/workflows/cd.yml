@@ -21,7 +21,7 @@ jobs:
     steps:
       - name: checkout
         id: step1
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
         with:
           fetch-depth: 0
       - name: get modified projects
@@ -37,7 +37,9 @@ jobs:
               lastCommit='${{ github.event.head_ref }}'
               ;;
           esac
-          echo "changedFiles=$(git diff --name-only --diff-filter=d "${lastCommit}" "${firstCommit}" | xargs -L1 dirname | uniq | grep -o "$(ls di/projects)")" >> "$GITHUB_OUTPUT"
+          echo 'changedFiles<<EOF' >> $GITHUB_OUTPUT
+          echo "$(git diff --name-only --diff-filter=d "${lastCommit}" "${firstCommit}" | xargs -L1 dirname | uniq | grep -o "$(ls di/projects)")" >> $GITHUB_OUTPUT
+          echo 'EOF' >> $GITHUB_OUTPUT
       - name: test output
         id: step3
         run: echo "result=hello" >> "$GITHUB_OUTPUT"
@@ -50,13 +52,13 @@ jobs:
     # Steps represent a sequence of tasks that will be executed as part of the job
     steps:
       # Checks-out your repository under $GITHUB_WORKSPACE, so your job can access it
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
       # sets up python environment for deployment utilities
       - name: setup python
-        uses: actions/setup-python@v5.6.0
+        uses: actions/setup-python@v6
         with:
           # Version range or exact version of Python or PyPy to use, using SemVer's version range syntax. Reads from .python-version if unset.
-          python-version: '3.11.13' # optional
+          python-version: '3.13.13' # optional
           # File containing the Python version to use. Example: .python-version
           # python-version-file: # optional
           # Used to specify a package manager for caching in the default directory. Supported values: pip, pipenv, poetry.
@@ -76,11 +78,12 @@ jobs:
           # When 'true', use the freethreaded version of Python.
           # freethreaded: # optional
       - name: setup tools
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
         with:
-          repository: dmo-qlik-org/qtc-sdk
+          repository: dmo-qlik-org/qt-di
           token: ${{ secrets.PAT }}
           path: tools
+          ref: env-management
       - name: install dependencies
         run: pip install -r "tools/requirements.txt"
       - name: zip changes and deploy
