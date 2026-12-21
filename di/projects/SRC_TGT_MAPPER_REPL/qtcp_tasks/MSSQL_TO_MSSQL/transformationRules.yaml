@@ -12,28 +12,6 @@ rules:
         HeyIAmAColumn4: HeyIAmAColumn4_Refactored
         HeyIAmAColumn6: HeyIAmAColumn6_Refactored
     name: Rule_1
-  - actionType: CHANGE_COLUMN_DATA_TYPE
-    scopeType: COLUMN
-    scope:
-      whereTableName: RenameTesting
-      whereColumnName: HeyIAmAColumn4
-    action:
-      column:
-        datatype:
-          type: WSTRING
-        name: HeyIAmAColumn4
-    name: Rule_2
-  - actionType: CHANGE_COLUMN_DATA_TYPE
-    scopeType: COLUMN
-    scope:
-      whereTableName: RenameTesting
-      whereColumnName: HeyIAmAColumn6
-    action:
-      column:
-        datatype:
-          type: WSTRING
-        name: HeyIAmAColumn6
-    name: Rule_3
   - actionType: REPLACE_COLUMN_VALUE
     scopeType: COLUMN
     scope:
@@ -45,7 +23,7 @@ rules:
         alias:
           - name: HeyIAmAColumn
             value: HeyIAmAColumn
-    name: Rule_4
+    name: Rule_2
   - actionType: REPLACE_COLUMN_VALUE
     scopeType: COLUMN
     scope:
@@ -57,7 +35,7 @@ rules:
         alias:
           - name: HeyIAmAColumn2
             value: HeyIAmAColumn2
-    name: Rule_5
+    name: Rule_3
   - actionType: REPLACE_COLUMN_VALUE
     scopeType: COLUMN
     scope:
@@ -69,14 +47,13 @@ rules:
         alias:
           - name: HeyIAmAColumn3
             value: HeyIAmAColumn3
-    name: Rule_6
+    name: Rule_4
   - actionType: REPLACE_COLUMN_VALUE
     scopeType: COLUMN
     scope:
       whereTableName: RenameTesting
       whereColumnName: HeyIAmAColumn4
     action:
-      renameType: RENAME
       expression:
         expressionStatement: ${HeyIAmAColumn4}
         alias:
@@ -86,7 +63,7 @@ rules:
       column:
         datatype:
           type: WSTRING
-    name: Rule_7
+    name: Rule_5
   - actionType: REPLACE_COLUMN_VALUE
     scopeType: COLUMN
     scope:
@@ -98,7 +75,11 @@ rules:
         alias:
           - name: HeyIAmAColumn6
             value: HeyIAmAColumn6
-    name: Rule_8
+      applyColumnDatatype: true
+      column:
+        datatype:
+          type: WSTRING
+    name: Rule_6
 modifiedByAi:
-  lastUpdated: '2026-12-21T15:43:15.085Z'
+  lastUpdated: '2026-12-21T15:53:15.150Z'
   model: claude-sonnet-5-5
