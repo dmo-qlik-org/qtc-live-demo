@@ -1,0 +1,85 @@
+rules:
+  - actionType: RENAME_COLUMN
+    scopeType: COLUMN
+    scope:
+      whereTableName: RenameTesting
+    action:
+      renameType: NAME_MAPPING
+      valueMapping:
+        HeyIAmAColumn: HeyIAmAColumn_Renamed
+        HeyIAmAColumn2: HeyIAmAColumn2_Renamed
+        HeyIAmAColumn3: HeyIAmAColumn3_Renamed
+        HeyIAmAColumn4: HeyIAmAColumn4_Refactored
+        HeyIAmAColumn6: HeyIAmAColumn6_Refactored
+    name: Rule_1
+  - actionType: REPLACE_COLUMN_VALUE
+    scopeType: COLUMN
+    scope:
+      whereTableName: RenameTesting
+      whereColumnName: HeyIAmAColumn
+    action:
+      expression:
+        expressionStatement: ${HeyIAmAColumn}
+        alias:
+          - name: HeyIAmAColumn
+            value: HeyIAmAColumn
+    name: Rule_2
+  - actionType: REPLACE_COLUMN_VALUE
+    scopeType: COLUMN
+    scope:
+      whereTableName: RenameTesting
+      whereColumnName: HeyIAmAColumn2
+    action:
+      expression:
+        expressionStatement: ${HeyIAmAColumn2}
+        alias:
+          - name: HeyIAmAColumn2
+            value: HeyIAmAColumn2
+    name: Rule_3
+  - actionType: REPLACE_COLUMN_VALUE
+    scopeType: COLUMN
+    scope:
+      whereTableName: RenameTesting
+      whereColumnName: HeyIAmAColumn3
+    action:
+      expression:
+        expressionStatement: ${HeyIAmAColumn3}
+        alias:
+          - name: HeyIAmAColumn3
+            value: HeyIAmAColumn3
+    name: Rule_4
+  - actionType: REPLACE_COLUMN_VALUE
+    scopeType: COLUMN
+    scope:
+      whereTableName: RenameTesting
+      whereColumnName: HeyIAmAColumn4
+    action:
+      expression:
+        expressionStatement: ${HeyIAmAColumn4}
+        alias:
+          - name: HeyIAmAColumn4
+            value: HeyIAmAColumn4
+      applyColumnDatatype: true
+      column:
+        datatype:
+          type: WSTRING
+    name: Rule_5
+  - actionType: REPLACE_COLUMN_VALUE
+    scopeType: COLUMN
+    scope:
+      whereTableName: RenameTesting
+      whereColumnName: HeyIAmAColumn6
+    action:
+      expression:
+        expressionStatement: ${HeyIAmAColumn6}
+        alias:
+          - name: HeyIAmAColumn6
+            value: HeyIAmAColumn6
+      applyColumnDatatype: true
+      column:
+        datatype:
+          type: WSTRING
+    name: Rule_6
+modifiedByAi:
+  lastUpdated: '2026-12-21T20:26:23.622Z'
+  model: claude-sonnet-5-5
