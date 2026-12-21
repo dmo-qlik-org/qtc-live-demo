@@ -1,0 +1,5 @@
+sourceConnection: '{{task.mssql_to_mssql-jqmh.sourceConnection}}'
+explicitlySelected:
+  - name: RenameTesting
+    schema: '{{task.mssql_to_mssql-jqmh:null$_$dbo.schema}}'
+    type: TABLE

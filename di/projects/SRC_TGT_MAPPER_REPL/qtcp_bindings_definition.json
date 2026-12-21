@@ -2,7 +2,19 @@
   "variables": {
     "cloudStagingConnection": "",
     "platformConnection": "",
-    "projectName": ""
+    "projectName": "",
+    "task.mssql_to_mssql-jqmh.sourceConnection": "",
+    "task.mssql_to_mssql-jqmh.targetConnection": "",
+    "task.mssql_to_mssql-jqmh.targetControlTableSchema": "",
+    "task.mssql_to_mssql-jqmh.targetStorageConnection": "",
+    "task.mssql_to_mssql-jqmh:null$_$dbo.schema": ""
   },
-  "connectionProperties": {}
+  "connectionProperties": {
+    "task.mssql_to_mssql-jqmh.sourceConnection": {
+      "type": "repsrc_mssql"
+    },
+    "task.mssql_to_mssql-jqmh.targetConnection": {
+      "type": "reptgt_mssqltarget"
+    }
+  }
 }
