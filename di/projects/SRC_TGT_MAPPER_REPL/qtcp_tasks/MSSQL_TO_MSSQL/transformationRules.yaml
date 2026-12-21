@@ -62,7 +62,7 @@ rules:
       applyColumnDatatype: true
       column:
         datatype:
-          type: WSTRING
+          type: STRING
     name: Rule_5
   - actionType: REPLACE_COLUMN_VALUE
     scopeType: COLUMN
@@ -78,8 +78,8 @@ rules:
       applyColumnDatatype: true
       column:
         datatype:
-          type: WSTRING
+          type: STRING
     name: Rule_6
 modifiedByAi:
-  lastUpdated: '2026-12-21T15:53:15.150Z'
+  lastUpdated: '2026-12-21T16:01:10.261Z'
   model: claude-sonnet-5-5
