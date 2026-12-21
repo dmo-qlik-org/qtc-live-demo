@@ -10,6 +10,8 @@ settings:
   taskSettings:
     fullLoad: true
     applyChanges: true
+  fullLoadOptions:
+    tableExistsHandling: TRUNCATE
   storeChangesOptions:
     changeTableHeaderColumn:
       - id: STREAM_POSITION
